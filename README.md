@@ -51,4 +51,4 @@ I'm always open to opportunities where I can learn from strong teams, work on me
 
 I'm interested in **Software Development, Full-Stack Development, AI/ML and innovative engineering projects**.
 
-[LinkedIn](https://www.linkedin.com/in/viditi-joshi-122115281/) • [GitHub](https://github.com/)
+[LinkedIn](https://www.linkedin.com/in/viditi-joshi-122115281/) • [GitHub](https://github.com/vj2573)
