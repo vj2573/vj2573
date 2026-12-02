@@ -1,110 +1,54 @@
-# Hi 👋, I'm Viditi Joshi
+# Hi, I'm Viditi Joshi 👋
 
-### Computer Science Undergraduate @ IIIT Vadodara | Software Developer | AI/ML Enthusiast
+### Computer Science Undergraduate | Software Development | AI/ML
 
-I'm a Computer Science undergraduate at **IIIT Vadodara** with a **9.02 CPI**, interested in building software that solves real problems and understanding the technology behind it.
+I'm a Computer Science student at **IIIT Vadodara** with a **9.02 CPI**, who enjoys understanding how things work and turning that understanding into something I can build.
 
-I enjoy learning by building — from full-stack web applications to AI/ML projects and research involving Deep Reinforcement Learning.
+I'm curious by nature — I like exploring technologies outside my comfort zone, asking questions, and learning by actually building things.
 
----
+### 🚀 What I'm Working With
 
-## 👩‍💻 About Me
+- **Languages:** Java, JavaScript, Python, C, SQL
+- **Development:** React, Node.js, Express.js, HTML, CSS
+- **Core CS:** DSA, OOP, DBMS, Operating Systems, Computer Networks
+- **AI/ML:** Machine Learning, Generative AI, AI Agents, RAG, Explainable AI
+- **Tools:** Git, GitHub, VS Code, Power BI
 
-- 🎓 **B.Tech in Computer Science & Engineering** @ IIIT Vadodara
-- 📊 **9.02 CPI**
-- 💻 Interested in **Software & Full-Stack Development**
-- 🤖 Exploring **AI/ML, Generative AI & AI Agents**
-- 🔬 Researching **Deep Reinforcement Learning & Secure THz Communication**
-- 🚀 I enjoy learning new technologies and turning what I learn into projects
-- 🤝 Open to **Software Development, Full-Stack & AI/ML opportunities**
+### 🔭 Currently Exploring
 
----
+- Full-Stack Web Development
+- AI-powered applications and AI Agents
+- Machine Learning & Explainable AI
+- Data Structures & Algorithms
+- Building scalable and practical software
 
-## 🛠️ Tech Stack
+### 🧠 Research & Projects
 
-### 💻 Languages
+**🔬 Research Intern — IIIT Vadodara**  
+Working on **STAR-RIS-assisted THz communication** and physical-layer security, exploring Deep Reinforcement Learning approaches for beamforming and secure communication.
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=java,js,python,c,html,css,sql](https://skillicons.dev/icons?i=java,js,python,c,html,css,sql)" /> \</p>
+**🌱 GreenLoad AI**  
+An Explainable AI project for **energy consumption anomaly detection and sustainable recommendations**, combining machine learning with explainability.
 
-### 🎨 Frontend
+**💻 ConnectHive**  
+A collaborative full-stack platform built with **React, Node.js, Express.js and MySQL**, featuring authentication, messaging, notifications and feedback systems.
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,html,css,tailwind](https://skillicons.dev/icons?i=react,html,css,tailwind)" />
-\</p>
+### 🏆 A Few Things About Me
 
-### ⚙️ Backend & Database
+- 🎓 **9.02 CPI** at IIIT Vadodara
+- 📚 Strong academic foundation with **97.2% in Class 10** and **95.6% in Class 12 (CBSE)**
+- 🤖 Completed an **AI for Sustainability** virtual internship involving Generative AI, AI Agents and RAG
+- 🧩 I enjoy solving problems and continuously improving my DSA skills
+- 🌱 I believe good development comes from understanding **why** something works, not just making it work
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,mysql](https://skillicons.dev/icons?i=nodejs,express,mysql)" />
-\</p>
+### 📌 My Approach
 
-### 🤖 AI / ML
+> **Learn → Build → Break → Understand → Improve**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" /> \</p>
+I'm always open to opportunities where I can learn from strong teams, work on meaningful engineering problems, and contribute while growing as a developer.
 
-**Machine Learning • Generative AI • AI Agents • RAG • Explainable AI • Deep Reinforcement Learning**
+### 🤝 Let's Connect
 
-### 🧰 Tools & Platforms
+I'm interested in **Software Development, Full-Stack Development, AI/ML and innovative engineering projects**.
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman](https://skillicons.dev/icons?i=git,github,vscode,postman)" />
-\</p>
-
----
-
-## 🚀 What I've Been Building
-
-### 🌱 GreenLoad AI
-
-**Explainable AI for Energy Consumption Anomaly Detection & Sustainable Recommendations**
-
-Built around machine learning and explainability to identify unusual energy-consumption patterns and provide sustainable recommendations.
-
-**Tech:** Python • Pandas • Scikit-learn • Isolation Forest • SHAP • React
-
----
-
-### 💬 ConnectHive
-
-A full-stack collaboration platform developed as a team project.
-
-Worked on modules including **feedback, messaging, notifications and data handling**, with authentication and a MySQL-backed backend.
-
-**Tech:** React • Node.js • Express.js • MySQL • JWT
-
----
-
-### 🔬 Research — IIIT Vadodara
-
-Working on **STAR-RIS-assisted THz communication** and physical-layer security under imperfect eavesdropper CSI.
-
-Exploring **Deep Reinforcement Learning** approaches for active/passive beamforming and secure communication.
-
----
-
-## 🏆 Highlights
-
-- 🎓 **9.02 CPI** — IIIT Vadodara
-- 📚 **97.2%** in Class 10
-- 📚 **95.6%** in Class 12 — CBSE
-- 🤖 **AI for Sustainability** Virtual Internship
-- 🧠 Experience with **Generative AI, RAG & AI Agents**
-- 🔬 Research experience in **Deep Reinforcement Learning**
-
----
-
-## 📊 GitHub Stats
-
-\<p>   \<img src="[https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&hide_border=true\&count_private=true)" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&hide_border=true)" /> \</p>
-
----
-
-## 📫 Connect With Me
-
-\<p>   \<a href="[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/viditi-joshi-122115281/](https://www.linkedin.com/in/viditi-joshi-122115281/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
-
----
-
-### ✨ My Approach
-
-**Learn → Build → Break → Understand → Improve**
+[LinkedIn](https://www.linkedin.com/in/viditi-joshi-122115281/) • [GitHub](https://github.com/)
