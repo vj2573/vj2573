@@ -4,7 +4,7 @@
 
 I'm a Computer Science student at **IIIT Vadodara** with a **9.02 CPI**, who enjoys understanding how things work and turning that understanding into something I can build.
 
-I'm curious by nature — I like exploring technologies outside my comfort zone, asking questions, and learning by actually building things.
+I'm curious by nature , I like exploring technologies outside my comfort zone, asking questions, and learning by actually building things.
 
 ### 🚀 What I'm Working With
 
